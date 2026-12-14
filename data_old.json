@@ -1,0 +1,42 @@
+[
+    {
+        "title": "З/П",
+        "category": "финансы",
+        "amount": 30000.0,
+        "date": "08.12.2026",
+        "isIncome": true,
+        "icon": "💰"
+    },
+    {
+        "title": "Palit GeForce RTX 5090",
+        "category": "электроника",
+        "amount": 850000.0,
+        "date": "08.12.2026",
+        "isIncome": false,
+        "icon": "💸"
+    },
+    {
+        "title": "кредит",
+        "category": "финансы",
+        "amount": 1500000.0,
+        "date": "08.12.2026",
+        "isIncome": true,
+        "icon": "💰"
+    },
+    {
+        "title": "свитер",
+        "category": "одежда",
+        "amount": 6300.0,
+        "date": "08.12.2026",
+        "isIncome": false,
+        "icon": "💸"
+    },
+    {
+        "title": "чек№89481138 магазин № 1",
+        "category": "еда",
+        "amount": 2300.0,
+        "date": "08.12.2026",
+        "isIncome": false,
+        "icon": "💸"
+    }
+]

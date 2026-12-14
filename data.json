@@ -1,0 +1,514 @@
+[
+    {
+        "title": "Пятёрочка",
+        "category": "Еда",
+        "amount": 9995,
+        "date": "08.12.2026",
+        "isIncome": false,
+        "icon": "💸"
+    },
+    {
+        "title": "Магнит",
+        "category": "Еда",
+        "amount": 5334,
+        "date": "08.12.2026",
+        "isIncome": false,
+        "icon": "💸"
+    },
+    {
+        "title": "Бензин",
+        "category": "Транспорт",
+        "amount": 262,
+        "date": "08.12.2026",
+        "isIncome": false,
+        "icon": "💸"
+    },
+    {
+        "title": "Фриланс",
+        "category": "Доход",
+        "amount": 1500,
+        "date": "08.12.2026",
+        "isIncome": true,
+        "icon": "💰"
+    },
+    {
+        "title": "Шоколад",
+        "category": "Еда",
+        "amount": 12065,
+        "date": "11.12.2026",
+        "isIncome": false,
+        "icon": "💸"
+    },
+    {
+        "title": "Концерт",
+        "category": "Развлечения",
+        "amount": 7025,
+        "date": "11.12.2026",
+        "isIncome": false,
+        "icon": "💸"
+    },
+    {
+        "title": "Кино",
+        "category": "Развлечения",
+        "amount": 5825,
+        "date": "07.12.2026",
+        "isIncome": false,
+        "icon": "💸"
+    },
+    {
+        "title": "Врач",
+        "category": "Здоровье",
+        "amount": 1659,
+        "date": "04.12.2026",
+        "isIncome": false,
+        "icon": "💸"
+    },
+	{
+        "title": "З/П",
+        "category": "финансы",
+        "amount": 100000.0,
+        "date": "01.12.2026",
+        "isIncome": true,
+        "icon": "💰"
+    },
+    {
+        "title": "Шоколад",
+        "category": "Еда",
+        "amount": 8338,
+        "date": "29.11.2026",
+        "isIncome": false,
+        "icon": "💸"
+    },
+    {
+        "title": "Метро",
+        "category": "Транспорт",
+        "amount": 13602,
+        "date": "27.11.2026",
+        "isIncome": false,
+        "icon": "💸"
+    },
+    {
+        "title": "Метро",
+        "category": "Транспорт",
+        "amount": 12103,
+        "date": "24.11.2026",
+        "isIncome": false,
+        "icon": "💸"
+    },
+    {
+        "title": "Коммуналка",
+        "category": "Жильё",
+        "amount": 2943,
+        "date": "23.11.2026",
+        "isIncome": false,
+        "icon": "💸"
+    },
+    {
+        "title": "Коммуналка",
+        "category": "Жильё",
+        "amount": 12538,
+        "date": "21.11.2026",
+        "isIncome": false,
+        "icon": "💸"
+    },
+    {
+        "title": "Магнит",
+        "category": "Еда",
+        "amount": 14546,
+        "date": "16.11.2026",
+        "isIncome": false,
+        "icon": "💸"
+    },
+    {
+        "title": "Шоколад",
+        "category": "Еда",
+        "amount": 12717,
+        "date": "16.11.2026",
+        "isIncome": false,
+        "icon": "💸"
+    },
+    {
+        "title": "Спортзал",
+        "category": "Здоровье",
+        "amount": 10427,
+        "date": "15.11.2026",
+        "isIncome": false,
+        "icon": "💸"
+    },
+    {
+        "title": "Бар",
+        "category": "Развлечения",
+        "amount": 10015,
+        "date": "14.11.2026",
+        "isIncome": false,
+        "icon": "💸"
+    },
+    {
+        "title": "Автобус",
+        "category": "Транспорт",
+        "amount": 6839,
+        "date": "11.11.2026",
+        "isIncome": false,
+        "icon": "💸"
+    },
+    {
+        "title": "Аренда",
+        "category": "Жильё",
+        "amount": 8972,
+        "date": "11.11.2026",
+        "isIncome": false,
+        "icon": "💸"
+    },
+    {
+        "title": "Спортзал",
+        "category": "Здоровье",
+        "amount": 8088,
+        "date": "07.11.2026",
+        "isIncome": false,
+        "icon": "💸"
+    },
+    {
+        "title": "Кофе",
+        "category": "Еда",
+        "amount": 13944,
+        "date": "06.11.2026",
+        "isIncome": false,
+        "icon": "💸"
+    },
+    {
+        "title": "Пятёрочка",
+        "category": "Еда",
+        "amount": 3047,
+        "date": "06.11.2026",
+        "isIncome": false,
+        "icon": "💸"
+    },
+    {
+        "title": "Бар",
+        "category": "Развлечения",
+        "amount": 4942,
+        "date": "04.11.2026",
+        "isIncome": false,
+        "icon": "💸"
+    },
+    {
+        "title": "Аренда",
+        "category": "Жильё",
+        "amount": 1248,
+        "date": "03.11.2026",
+        "isIncome": false,
+        "icon": "💸"
+    },
+    {
+        "title": "Подарок",
+        "category": "Доход",
+        "amount": 5000,
+        "date": "03.11.2026",
+        "isIncome": true,
+        "icon": "💰"
+    },
+    {
+        "title": "Подарок",
+        "category": "Доход",
+        "amount": 5000,
+        "date": "02.11.2026",
+        "isIncome": true,
+        "icon": "💰"
+    },
+    {
+        "title": "Такси",
+        "category": "Транспорт",
+        "amount": 7057,
+        "date": "02.11.2026",
+        "isIncome": false,
+        "icon": "💸"
+    },
+    {
+        "title": "Коммуналка",
+        "category": "Жильё",
+        "amount": 3529,
+        "date": "01.11.2026",
+        "isIncome": false,
+        "icon": "💸"
+    },
+    {
+        "title": "Подарок",
+        "category": "Доход",
+        "amount": 1500,
+        "date": "30.10.2026",
+        "isIncome": true,
+        "icon": "💰"
+    },
+	{
+        "title": "З/П",
+        "category": "финансы",
+        "amount": 100000.0,
+        "date": "01.11.2026",
+        "isIncome": true,
+        "icon": "💰"
+    },
+    {
+        "title": "Врач",
+        "category": "Здоровье",
+        "amount": 3143,
+        "date": "29.10.2026",
+        "isIncome": false,
+        "icon": "💸"
+    },
+    {
+        "title": "Магнит",
+        "category": "Еда",
+        "amount": 7707,
+        "date": "29.10.2026",
+        "isIncome": false,
+        "icon": "💸"
+    },
+    {
+        "title": "Бензин",
+        "category": "Транспорт",
+        "amount": 13998,
+        "date": "28.10.2026",
+        "isIncome": false,
+        "icon": "💸"
+    },
+    {
+        "title": "Пятёрочка",
+        "category": "Еда",
+        "amount": 984,
+        "date": "27.10.2026",
+        "isIncome": false,
+        "icon": "💸"
+    },
+    {
+        "title": "Кино",
+        "category": "Развлечения",
+        "amount": 9117,
+        "date": "26.10.2026",
+        "isIncome": false,
+        "icon": "💸"
+    },
+    {
+        "title": "Метро",
+        "category": "Транспорт",
+        "amount": 4135,
+        "date": "26.10.2026",
+        "isIncome": false,
+        "icon": "💸"
+    },
+    {
+        "title": "Концерт",
+        "category": "Развлечения",
+        "amount": 4568,
+        "date": "24.10.2026",
+        "isIncome": false,
+        "icon": "💸"
+    },
+    {
+        "title": "ВкусВилл",
+        "category": "Еда",
+        "amount": 6340,
+        "date": "24.10.2026",
+        "isIncome": false,
+        "icon": "💸"
+    },
+    {
+        "title": "Шоколад",
+        "category": "Еда",
+        "amount": 14620,
+        "date": "23.10.2026",
+        "isIncome": false,
+        "icon": "💸"
+    },
+    {
+        "title": "Такси",
+        "category": "Транспорт",
+        "amount": 9514,
+        "date": "23.10.2026",
+        "isIncome": false,
+        "icon": "💸"
+    },
+    {
+        "title": "Магнит",
+        "category": "Еда",
+        "amount": 12742,
+        "date": "21.10.2026",
+        "isIncome": false,
+        "icon": "💸"
+    },
+    {
+        "title": "Спортзал",
+        "category": "Здоровье",
+        "amount": 13409,
+        "date": "19.10.2026",
+        "isIncome": false,
+        "icon": "💸"
+    },
+    {
+        "title": "ВкусВилл",
+        "category": "Еда",
+        "amount": 14514,
+        "date": "19.10.2026",
+        "isIncome": false,
+        "icon": "💸"
+    },
+    {
+        "title": "Врач",
+        "category": "Здоровье",
+        "amount": 1980,
+        "date": "18.10.2026",
+        "isIncome": false,
+        "icon": "💸"
+    },
+    {
+        "title": "Бар",
+        "category": "Развлечения",
+        "amount": 669,
+        "date": "15.10.2026",
+        "isIncome": false,
+        "icon": "💸"
+    },
+    {
+        "title": "Магнит",
+        "category": "Еда",
+        "amount": 5948,
+        "date": "14.10.2026",
+        "isIncome": false,
+        "icon": "💸"
+    },
+    {
+        "title": "Steam",
+        "category": "Развлечения",
+        "amount": 11840,
+        "date": "10.10.2026",
+        "isIncome": false,
+        "icon": "💸"
+    },
+    {
+        "title": "ВкусВилл",
+        "category": "Еда",
+        "amount": 11348,
+        "date": "08.10.2026",
+        "isIncome": false,
+        "icon": "💸"
+    },
+	{
+        "title": "З/П",
+        "category": "финансы",
+        "amount": 100000.0,
+        "date": "01.10.2026",
+        "isIncome": true,
+        "icon": "💰"
+    },
+    {
+        "title": "Зарплата",
+        "category": "Доход",
+        "amount": 50000,
+        "date": "06.10.2026",
+        "isIncome": true,
+        "icon": "💰"
+    },
+    {
+        "title": "Концерт",
+        "category": "Развлечения",
+        "amount": 3438,
+        "date": "05.10.2026",
+        "isIncome": false,
+        "icon": "💸"
+    },
+    {
+        "title": "Аптека",
+        "category": "Здоровье",
+        "amount": 4106,
+        "date": "04.10.2026",
+        "isIncome": false,
+        "icon": "💸"
+    },
+    {
+        "title": "Спортзал",
+        "category": "Здоровье",
+        "amount": 2509,
+        "date": "27.09.2026",
+        "isIncome": false,
+        "icon": "💸"
+    },
+    {
+        "title": "Аренда",
+        "category": "Жильё",
+        "amount": 7620,
+        "date": "26.09.2026",
+        "isIncome": false,
+        "icon": "💸"
+    },
+    {
+        "title": "Фриланс",
+        "category": "Доход",
+        "amount": 1500,
+        "date": "26.09.2026",
+        "isIncome": true,
+        "icon": "💰"
+    },
+    {
+        "title": "Автобус",
+        "category": "Транспорт",
+        "amount": 13351,
+        "date": "26.09.2026",
+        "isIncome": false,
+        "icon": "💸"
+    },
+    {
+        "title": "Шоколад",
+        "category": "Еда",
+        "amount": 9814,
+        "date": "23.09.2026",
+        "isIncome": false,
+        "icon": "💸"
+    },
+    {
+        "title": "Интернет",
+        "category": "Жильё",
+        "amount": 5028,
+        "date": "22.09.2026",
+        "isIncome": false,
+        "icon": "💸"
+    },
+    {
+        "title": "Steam",
+        "category": "Развлечения",
+        "amount": 11471,
+        "date": "22.09.2026",
+        "isIncome": false,
+        "icon": "💸"
+    },
+    {
+        "title": "Спортзал",
+        "category": "Здоровье",
+        "amount": 2681,
+        "date": "19.09.2026",
+        "isIncome": false,
+        "icon": "💸"
+    },
+    {
+        "title": "Концерт",
+        "category": "Развлечения",
+        "amount": 5503,
+        "date": "17.09.2026",
+        "isIncome": false,
+        "icon": "💸"
+    },
+    {
+        "title": "Такси",
+        "category": "Транспорт",
+        "amount": 12478,
+        "date": "17.09.2026",
+        "isIncome": false,
+        "icon": "💸"
+    },
+	{
+        "title": "З/П",
+        "category": "финансы",
+        "amount": 100000.0,
+        "date": "01.10.2026",
+        "isIncome": true,
+        "icon": "💰"
+    }
+]
